@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+*.wav
+*.mp3
+*.ogg
+*.flac
+node_modules/
